@@ -1,0 +1,15 @@
+{
+  "name": "interview-react-redux-node-reference",
+  "version": "1.0.0",
+  "description": "Runnable senior/staff front-end interview reference project covering React, Redux Toolkit patterns, and Node.js API design.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test server/**/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
